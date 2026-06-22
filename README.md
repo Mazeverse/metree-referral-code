@@ -8,3 +8,6 @@ Target keywords:
 - 미트리 추천인코드
 
 Deploy with Cloudflare Pages.
+
+
+Live URL: https://metree-referral-code.pages.dev/
